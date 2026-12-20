@@ -1,0 +1,1 @@
+# global-golden-visa-property-hub
